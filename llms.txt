@@ -1,0 +1,30 @@
+# BreathiZen Product Guide
+
+> Independent, affiliate-funded price and value page about BreathiZen, a herbal liquid dietary supplement marketed for breathing wellness. Not the manufacturer or seller. Facts checked 2 December 2026.
+
+## Key facts
+- Form and serving: liquid; 4 pumps (0.60 mL) once daily per the seller.
+- Supply: label shows 2 oz (60 mL); seller prices each bottle as a 30-day supply.
+- Allergens: no statement published; contains pineapple, citrus and mushroom-derived ingredients.
+- No clinical trial of the finished product was found.
+- The seller's main page and the linked order page show different package offers.
+- Listed ingredients: Mullein Leaf Extract (10:1); Ginger Root Extract; Bromelain Powder (pineapple); Organic Lemon Extract; Organic Cordyceps militaris Fruit Extract
+- Package prices shown: 2 Bottles $79/bottle ($9.99 Shipping), 3 Bottles $69/bottle (FREE Shipping), 6 Bottles $49/bottle (FREE Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://breathizen-us-buy-usa.vercel.app/): overview and product information
+- [Ingredients](https://breathizen-us-buy-usa.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://breathizen-us-buy-usa.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://breathizen-us-buy-usa.vercel.app/#pricing): package options
+- [FAQ](https://breathizen-us-buy-usa.vercel.app/#faq): 10 questions
+- [Sources](https://breathizen-us-buy-usa.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://breathizen-us-buy-usa.vercel.app/privacy-policy/)
+- [Terms of Use](https://breathizen-us-buy-usa.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://breathizen-us-buy-usa.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://breathizen-us-buy-usa.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://breathizen-us-buy-usa.vercel.app/shipping-policy/)
+- [Refund Policy](https://breathizen-us-buy-usa.vercel.app/refund-policy/)
